@@ -1,0 +1,13 @@
+/iso/*
+!/iso/.gitkeep
+/third_party/limine-*.tar.gz*
+*.o
+*.d
+*.img
+*.bin
+*.elf
+*.exe
+*.log
+/.idea/*
+!/.idea/runConfigurations/
+*.iml
