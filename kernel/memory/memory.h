@@ -16,6 +16,6 @@ size_t memory_get_physical_address_limit();
 size_t memory_get_physical_memory_limit();
 void * memory_physical_to_virtual(uintptr_t physical_address);
 uintptr_t memory_virtual_to_physical(void * virtual_address);
-void print_memory_map(memory_map_descriptor_t map); // Temporal
+void print_memory_map(memory_map_descriptor_t map);
 
 #endif //SEED_MEMORY_H
